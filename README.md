@@ -28,4 +28,4 @@ A quieter week here — heads down on something offline, or shipping through oth
 
 ---
 
-<sub>🤖 Auto-updated daily by a GitHub Action — last run 2026-12-01 20:04 UTC.</sub>
+<sub>🤖 Auto-updated daily by a GitHub Action — last run 2026-12-03 01:14 UTC.</sub>
