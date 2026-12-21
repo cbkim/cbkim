@@ -1,14 +1,12 @@
 {
-  "last_run": "2026-12-20T08:50:41.860730+00:00",
+  "last_run": "2026-12-21T09:52:35.620524+00:00",
   "username": "cbkim",
   "window_days": 7,
   "summary": {
     "commits": 0,
-    "prs_opened": 1,
+    "prs_opened": 0,
     "issues_opened": 0,
-    "active_repos": [
-      "Meldnest/study-rooms"
-    ],
+    "active_repos": [],
     "pinned_count": 0,
     "top_language": "Java"
   }

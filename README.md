@@ -11,10 +11,7 @@ _Pin some repositories on your profile to feature them here._
 
 ## 📅 The last 7 days on GitHub
 
-
-- **1** pull request opened
-
-Active in: [`Meldnest/study-rooms`](https://github.com/Meldnest/study-rooms)
+A quieter week here — heads down on something offline, or shipping through other channels.
 
 ## 💻 Recent tech mix
 
@@ -31,4 +28,4 @@ Active in: [`Meldnest/study-rooms`](https://github.com/Meldnest/study-rooms)
 
 ---
 
-<sub>🤖 Auto-updated daily by a GitHub Action — last run 2026-12-20 08:50 UTC.</sub>
+<sub>🤖 Auto-updated daily by a GitHub Action — last run 2026-12-21 09:52 UTC.</sub>
